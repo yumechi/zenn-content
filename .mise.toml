@@ -1,6 +1,6 @@
 [tools]
-"node" = "24"
-"npm:pnpm" = "latest"
+node = "24.14.1"
+pnpm = "11.6.0"
 
 [tasks.dev]
 description = "Start development server"
